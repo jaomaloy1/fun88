@@ -1,0 +1,166 @@
+{
+  "JuegosDeCasinoEnLinea": {
+    "Tragamonedas": [
+      {
+        "nombre": "Fiesta de Chile Picante",
+        "hotPick": true
+      },
+      {
+        "nombre": "Carnaval de Calacas",
+        "hotPick": true
+      },
+      {
+        "nombre": "Máquina Maya",
+        "hotPick": false
+      },
+      {
+        "nombre": "Martes de Tacos",
+        "hotPick": false
+      },
+      {
+        "nombre": "Keno de Cactus",
+        "hotPick": false
+      },
+      {
+        "nombre": "Ruleta de Tequila",
+        "hotPick": true
+      },
+      {
+        "nombre": "El Mariachi",
+        "hotPick": false
+      },
+      {
+        "nombre": "Guerrero Azteca",
+        "hotPick": false
+      },
+      {
+        "nombre": "Muertos Mariachi",
+        "hotPick": true
+      },
+      {
+        "nombre": "Caídas Aztecas",
+        "hotPick": false
+      },
+      {
+        "nombre": "Princesa Maya",
+        "hotPick": false
+      },
+      {
+        "nombre": "Leyendas de Lucha",
+        "hotPick": false
+      },
+      {
+        "nombre": "Narcos",
+        "hotPick": true
+      },
+      {
+        "nombre": "Premios Picantes",
+        "hotPick": true
+      },
+      {
+        "nombre": "El Jackpotto",
+        "hotPick": false
+      },
+      {
+        "nombre": "Montezuma",
+        "hotPick": false
+      },
+      {
+        "nombre": "Enlace de Fuego Olvera Street",
+        "hotPick": false
+      }
+    ],
+    "JuegosDeMesa": [
+      {
+        "nombre": "Blackjack",
+        "hotPick": true
+      },
+      {
+        "nombre": "Ruleta",
+        "hotPick": false
+      },
+      {
+        "nombre": "Bacará",
+        "hotPick": false
+      },
+      {
+        "nombre": "Craps",
+        "hotPick": false
+      },
+      {
+        "nombre": "Póker",
+        "hotPick": true
+      }
+    ],
+    "JuegosConCrupierEnVivo": [
+      {
+        "nombre": "Ruleta en Vivo",
+        "hotPick": false
+      },
+      {
+        "nombre": "Blackjack en Vivo",
+        "hotPick": true
+      },
+      {
+        "nombre": "Bacará en Vivo",
+        "hotPick": false
+      },
+      {
+        "nombre": "Póker en Vivo",
+        "hotPick": true
+      },
+      {
+        "nombre": "Programas en Vivo (Monopoly Live, Mega Wheel)",
+        "hotPick": true
+      }
+    ],
+    "VideoPókerYRasca": [
+      {
+        "nombre": "Jacks o Mejor",
+        "hotPick": false
+      },
+      {
+        "nombre": "Deuces Wild",
+        "hotPick": false
+      },
+      {
+        "nombre": "Doble Doble Bono Póker",
+        "hotPick": false
+      },
+      {
+        "nombre": "Tarjetas Rascas",
+        "hotPick": false
+      },
+      {
+        "nombre": "Bingo",
+        "hotPick": true
+      },
+      {
+        "nombre": "Lotería",
+        "hotPick": false
+      },
+      {
+        "nombre": "Keno",
+        "hotPick": false
+      }
+    ],
+    "JuegosTradicionales": [
+      {
+        "nombre": "Lotería",
+        "hotPick": true
+      },
+      {
+        "nombre": "Conquian",
+        "hotPick": false
+      },
+      {
+        "nombre": "Póker",
+        "hotPick": false
+      },
+      {
+        "nombre": "Monte",
+        "hotPick": false
+      }
+    ]
+  }
+}

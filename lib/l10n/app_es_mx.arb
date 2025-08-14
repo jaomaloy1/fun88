@@ -1,0 +1,23 @@
+{
+  "@@locale": "es-MX",
+  "welcome": "Bienvenido",
+  "guestUser": "Usuario Invitado",
+  "home": "Inicio",
+  "settings": "Configuración",
+  "about": "Acerca de",
+  "help": "Ayuda",
+  "login": "Iniciar Sesión",
+  "register": "Registrarse",
+  "searchGames": "Buscar juegos...",
+  "allGames": "Todos los Juegos",
+  "hotPicks": "Destacados",
+  "slots": "Tragamonedas",
+  "table": "Mesa",
+  "live": "En Vivo",
+  "poker": "Póker",
+  "traditional": "Tradicionales",
+  "noGamesFound": "No se encontraron juegos",
+  "tryAdjustingSearch": "Intenta ajustar tu búsqueda o selección de categoría",
+  "playNow": "Jugar Ahora",
+  "hot": "DESTACADO"
+}
